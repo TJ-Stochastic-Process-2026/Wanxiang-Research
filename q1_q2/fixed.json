@@ -1,0 +1,149 @@
+{
+  "official_commit": "065315cc5542dcdc6963332a47c5f21e691dbae8",
+  "csv_sha256": "d2bbc9f43c657d311df92b47b9d022679be9e47a8937dd7ab18d76e50cf47235",
+  "models": [
+    "SeasonalNaive",
+    "Median7",
+    "AutoRidge",
+    "AutoRandomForest"
+  ],
+  "forecast": {
+    "h": 96,
+    "step_size": 96,
+    "seasonality": 96,
+    "train_fraction": 0.6,
+    "validation_fraction": 0.2,
+    "metric": "mae",
+    "top_k": 4
+  },
+  "context": 672,
+  "num_samples": 3,
+  "tpe_seed_in_library": 0,
+  "forest": {
+    "n_estimators": 64,
+    "min_samples_leaf": 5,
+    "criterion": "squared_error",
+    "n_jobs": 1
+  },
+  "forest_search": {
+    "bootstrap": [
+      true,
+      false
+    ],
+    "max_depth": [
+      3,
+      10
+    ]
+  },
+  "primary_seed": 2026,
+  "sensitivity_seeds": [
+    3407,
+    2027
+  ],
+  "bootstrap": {
+    "lengths": [
+      3,
+      2,
+      5
+    ],
+    "replicates": 5000,
+    "seed": 3407
+  },
+  "replay_trials": {
+    "AutoRidge": [
+      {
+        "fit_intercept": false,
+        "alpha": 6.028030997340368
+      },
+      {
+        "fit_intercept": true,
+        "alpha": 8.326365835633831
+      },
+      {
+        "fit_intercept": false,
+        "alpha": 4.562047171833269
+      }
+    ],
+    "AutoRandomForest": [
+      {
+        "bootstrap": false,
+        "max_depth": 7
+      },
+      {
+        "bootstrap": true,
+        "max_depth": 9
+      },
+      {
+        "bootstrap": false,
+        "max_depth": 6
+      }
+    ]
+  },
+  "selected_trial": {
+    "AutoRidge": 2,
+    "AutoRandomForest": 0
+  },
+  "transform": [
+    {
+      "differences": [
+        1,
+        96
+      ],
+      "lag1_ewm_alpha": 0.9
+    },
+    {
+      "differences": [
+        1
+      ]
+    },
+    {
+      "differences": [
+        1,
+        96
+      ],
+      "lag": 96
+    }
+  ],
+  "plot": {
+    "seed": 2026,
+    "n_windows": 5
+  },
+  "sha256_lf": {
+    "examples/pvod_split_pipeline.py": "dfa1aba3852e3ff2fd410e1630604d2904f3ad814625b090dce9dd0faccc1131",
+    "dataset/PVOD/station00.csv": "ac602fa88900b2e861864487434330d4ec0df45e86058320afdaa82028504e9a",
+    "eneygyexpert/__init__.py": "3a9121f8e709c4f3c08cc8bf235dc7149516b74953b6d4b9cba349fc14676fe7",
+    "eneygyexpert/agent.py": "3ade8d637cd2c258daa87a6dd05332223e77356f068d04378770087d9a610e95",
+    "eneygyexpert/backtesting.py": "abb9692a529b0e40b44fbf039a1a95722fa2396c91bbeb4cab488d5478e4d1a8",
+    "eneygyexpert/data.py": "c904c8688e6234cb45ba35abb479e762c0fefbd2252cd704f4914c1c3fe0ef77",
+    "eneygyexpert/forecaster.py": "b430463d75c1a2940f6d2741bec097d05014a69e7ffc5a3a85cbdb425dcb3794",
+    "eneygyexpert/models/__init__.py": "34c29682afce7cc5c0fdea26e55945615afc57c90d6dc2d7cbba23a33ee918d1",
+    "eneygyexpert/models/adapters/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eneygyexpert/models/adapters/sktime.py": "914ac5bdd9f86772f33d6aff1e91ffdd2671c90d9c2bf30e67e0d2d0e116df82",
+    "eneygyexpert/models/prophet.py": "b655363b3611f400bed6e3d6b3a94b339085513a8db7b6a12b50ca0d0b08fee1",
+    "eneygyexpert/models/stats.py": "e19c1eaf8b21bfed64a9dabc541366c8a189cd8dde235dcc6ce6ecb3356d0dbb",
+    "eneygyexpert/models/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eneygyexpert/models/utils/forecaster.py": "c6bc00042153a308c775a5b4992b51f7099ecc9c5d9f98d99595ff4d59e64b01",
+    "eneygyexpert/models/utils/parallel_forecaster.py": "a4017f02d435f87e1e4f43f50b4bed582aaa9b26f4c5cb825081c21c066a5061",
+    "eneygyexpert/native_automl.py": "7641e25188a38ad06182771394524156b869147276251cee7ac118c224a89024",
+    "eneygyexpert/pipeline.py": "3b895b76d7421260da8798effea692081d0dd31f3ce5612c01c109cc00b29c4b",
+    "eneygyexpert/rolling_models/__init__.py": "d8cc5e26da12e17a692ecdc69bf92c97a87da952e8139e166b7b4681271c3a4b",
+    "eneygyexpert/rolling_models/common.py": "14a8bf50de59ba72977b22b7ed6ee6d12a911fc195b55ec56110e8d3fa8d4467",
+    "eneygyexpert/rolling_models/ensemble.py": "c44cce23e1e419457c86c511c20e877e99774a8ab472e47073fc865d74f68731",
+    "eneygyexpert/rolling_models/foundation.py": "04bad8b6c1c1bea9cee49382f94530b3f5d8f42fd50065869c00857d99936d94",
+    "eneygyexpert/rolling_models/ml.py": "345e575623edcd21ed45c9fd22d0e3eca42638c82749164eb35dec1ba462bfc8",
+    "eneygyexpert/rolling_models/neural.py": "ab71820108d228503a723250831f3f9aec6cf368b0e5b56392c84761b64b7f82",
+    "eneygyexpert/rolling_models/plotting.py": "d845d089b665fb964ddcab838f260efc443e36b1e6f49bdb16be6ffc9f6c61ca",
+    "eneygyexpert/rolling_models/prediction_ensemble.py": "02fa65dd8ce4801d04f042f4adfb4773d65eb3e7305da3a5565ab0a8e7ea2442",
+    "eneygyexpert/rolling_models/prophet.py": "c6809d72640afdab8cf1dc634ecad954a228b12bdcf44e97943c846d0db7f2a0",
+    "eneygyexpert/rolling_models/registry.py": "6d0108a58b87e2cbb4e2acba3c013f6974ff4443371a14fdf99a33c52b18ad1b",
+    "eneygyexpert/rolling_models/report.py": "50001d6bcecc988e529f0b299b985880d84162f921ec00f90759d43da44c84c7",
+    "eneygyexpert/rolling_models/sktime.py": "2de4db80a85b64a9d302439d17cce261261d49d055f49979739f7947aa88aa2a",
+    "eneygyexpert/rolling_models/stats.py": "bbbdf92cd8923bd908ed8958c279ffb9ec38b5187b20ed6b77ad47702d8c8315",
+    "eneygyexpert/test_rolling.py": "0f011d4a963fd09152262a9a3aee86a9ed6f6e72298fe33223784747e7683393",
+    "eneygyexpert/tuning.py": "7a43ba21be979ae1b8a2944dc26585dfffc3ec3d225e2f49695431264bfc4f8f",
+    "eneygyexpert/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eneygyexpert/utils/distributed.py": "61e11e27ed0010b6ae918c4d2acd0fac9ac752d8655cd6f2e769e3839d2d6299",
+    "eneygyexpert/utils/experiment_handler.py": "df3f9656891792c773653f50da12adf0590ed8b8d97ab7493d3a0cb7efc33a9a",
+    "eneygyexpert/window_models.py": "7fd335e6e33c832057c1bfdd9e9214f87a6e98b1d148636bcf49f9eb4b481360"
+  }
+}

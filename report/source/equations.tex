@@ -1,0 +1,85 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{equation}
+s_t=\frac{1}{t-96}\sum_{i=97}^{t}{|y_i-y_{i-96}|}
+\end{equation}
+\begin{equation}
+D=\frac{\sum_{i=1}^{96}{|a_i-b_i|}}{\sum_{i=1}^{96}{(a_i+b_i)}}
+\end{equation}
+\begin{equation}
+L_s=\frac{100}{96N_sC_s}\sum_{d=1}^{N_s}{\sum_{i=1}^{96}{|e_{sdi}|}},\quad L=\frac{L_A+L_B+L_C}{3}
+\end{equation}
+\begin{equation}
+\mathrm{Med}(P\mid\mathcal{I})=\mathrm{arg\,min}_{a}\,\mathrm{E}[|P-a|\mid\mathcal{I}]
+\end{equation}
+\begin{equation}
+q_{d+1}(k)=\frac{\sum_{j=1}^{K}{q_d(j)b_j(\mathbf{x}_d)A_{jk}}}{\sum_{j=1}^{K}{q_d(j)b_j(\mathbf{x}_d)}}
+\end{equation}
+\begin{equation}
+\mathbf{A}_{B}\approx\begin{pmatrix}0.8484&0.1249&0.0267\\0.0931&0.7715&0.1355\\1.93\times10^{-6}&0.3017&0.6983\end{pmatrix}
+\end{equation}
+\begin{equation}
+\mathrm{P}(D_j\ge m)=A_{jj}^{m-1},\quad \mathrm{E}(D_j)=\frac{1}{1-A_{jj}},\quad m=1,2,\ldots
+\end{equation}
+\begin{equation}
+\pi_d(k)=\mathrm{P}(Z_d=k\mid\mathcal{H}_d,\mathbf{f}_d)=\frac{q_d(k)g_k(\mathbf{f}_d)}{\sum_{j=1}^{K}{q_d(j)g_j(\mathbf{f}_d)}}
+\end{equation}
+\begin{equation}
+u_i=\min(1,\max(0,\frac{i-a+0.5}{m})),\quad H_i=900(\frac{m}{56})^{1.25}\sin^{1.2}(\pi u_i)
+\end{equation}
+\begin{equation}
+b=\max(0.62d_{320},0.35),\quad w_j=\exp(-\frac{d_j^2}{2b^2})
+\end{equation}
+\begin{equation}
+\lambda_i=\min(1,H_i/100),\quad \tilde{G}_i=\max(0,(1-\lambda_i)F_i+\lambda_i H_i M_i)
+\end{equation}
+\[
+v_d=\cos(2\pi(d-d_0)/365),\quad L_d=L_0+L_1v_d
+\]
+\[
+B_i=\cos^{\nu}(\pi(t_i-\tau_s)/L_d),\quad E_i=(a_0+a_1v_d)B_i
+\]
+\begin{equation}
+G_i=E_i(1-\ell c_i),\quad X_i=\mathrm{logit}(c_i)=\mathrm{ln}\frac{c_i}{1-c_i}
+\end{equation}
+\[
+\hat{k}=\frac{\mathrm{Cov}(r,J)}{\max(\mathrm{Var}(r),10^{-14})},\quad \hat{\delta}=\frac{\bar{J}}{\max(\hat{k},10^{-8})}-\bar{r},\quad c_i^f=\frac{b_+-(r_i+\hat{\delta})}{b_+-b_-}
+\]
+\begin{equation}
+\frac{1}{2}\mathrm{E}[(W_{i+h}-W_i)^2]=\sigma^2(1-\rho^h)
+\end{equation}
+\begin{equation}
+\bar W_{\mathrm{GLS}}=\frac{\mathbf{1}^{\top}\mathbf{R}^{-1}\mathbf{w}}{\mathbf{1}^{\top}\mathbf{R}^{-1}\mathbf{1}}=\frac{(1-\rho)\sum_{i=1}^{96}{W_i}+\rho(W_1+W_{96})}{96(1-\rho)+2\rho}
+\end{equation}
+\begin{equation}
+y=\eta_s g[1-\beta(T-25)-\gamma g]
+\end{equation}
+\begin{equation}
+a_i^*=\mathrm{inf}\{a\in[0,1]:F_i(a\mid\mathcal{I})\ge 1/2\}
+\end{equation}
+\[
+\mathrm{E}[R_i(\mathcal{I},Z)\mid\mathcal{I}]\le\mathrm{E}[|Y_i-a_i^*|\mid\mathcal{I}]=R_i(\mathcal{I})
+\]
+\begin{equation}
+b_z=\frac{(N_{jz}+0.5)f_z(\mathbf{q})}{\sum_{k=1}^{3}{(N_{jk}+0.5)f_k(\mathbf{q})}}
+\end{equation}
+\begin{equation}
+\mathbf{s}=(1-w)\mathbf{b}+w\mathbf{l},\quad \mathbf{r}=(1-w)\mathbf{b}+w\mathbf{p}
+\end{equation}
+\[
+A=1-\beta(T_0-25)-\gamma e,\quad B=\beta\Delta+\gamma\ell e
+\]
+\begin{equation}
+y(c)=D(1-\ell c)(A+Bc)+h,\quad \frac{\partial y}{\partial c}=-D(\ell A-B+2\ell Bc)
+\end{equation}
+\begin{equation}
+F_i(x\mid\mathcal{I})\simeq\sum_{z=1}^{3}{\pi_z\sum_{j=1}^{125}{\omega_j\Phi(\frac{\mu_{zi}-\mathrm{logit}(c_{zi}^*(x,\mathbf{u}_j))}{\sigma_z})}}
+\end{equation}
+\begin{equation}
+|P_i-\frac{S_i+U_i}{2}|\le\frac{|P_i-S_i|+|P_i-U_i|}{2}
+\end{equation}
+\begin{equation}
+R_m=\max_j(L_{jm}-\min_k L_{jk})
+\end{equation}
+\end{document}

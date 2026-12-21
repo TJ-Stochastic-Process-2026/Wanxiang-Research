@@ -1,0 +1,157 @@
+{
+  "periods": {
+    "sealed": [
+      "2025-10-04",
+      7
+    ],
+    "simulation": [
+      "2025-09-26",
+      12
+    ],
+    "official": [
+      "2025-11-29",
+      4
+    ]
+  },
+  "targets_sealed": [
+    "2025-10-12",
+    "2025-10-20",
+    "2025-10-28",
+    "2025-11-05",
+    "2025-11-13",
+    "2025-11-21",
+    "2025-11-29"
+  ],
+  "candidates": [
+    "C_match1",
+    "C_smooth",
+    "E_duo"
+  ],
+  "baseline": [
+    "SeasonalNaive",
+    "solution"
+  ],
+  "controls": [
+    "C_match0",
+    "C_no_clear",
+    "C_no_swing",
+    "C_no_change",
+    "C_free_zero",
+    "A_phys",
+    "C_median",
+    "D_tree",
+    "D_nohist",
+    "D_tree_s2026",
+    "D_tree_s3407",
+    "D_tree_s2027"
+  ],
+  "tree_seeds": [
+    2026,
+    3407,
+    2027
+  ],
+  "k": 320,
+  "metric": "All 96 points inc. night. 100 MAE / capacity by site, then arithmetic mean across sites A B C. Same dates. No dropped cases.",
+  "ablations": [
+    [
+      "C_match1",
+      "C_match0"
+    ],
+    [
+      "C_match1",
+      "C_no_clear"
+    ],
+    [
+      "C_match1",
+      "C_no_swing"
+    ],
+    [
+      "C_match1",
+      "C_no_change"
+    ],
+    [
+      "C_match1",
+      "C_free_zero"
+    ],
+    [
+      "C_match0",
+      "C_smooth"
+    ],
+    [
+      "C_smooth",
+      "A_phys"
+    ],
+    [
+      "C_smooth",
+      "C_median"
+    ],
+    [
+      "D_tree",
+      "D_nohist"
+    ],
+    [
+      "E_duo",
+      "D_tree"
+    ],
+    [
+      "E_duo",
+      "C_smooth"
+    ],
+    [
+      "C_match1",
+      "C_smooth"
+    ],
+    [
+      "C_match1",
+      "E_duo"
+    ]
+  ],
+  "stress": {
+    "ghi_down": [
+      "forecast",
+      "nwp_ghi",
+      0.9,
+      0
+    ],
+    "ghi_up": [
+      "forecast",
+      "nwp_ghi",
+      1.1,
+      0
+    ],
+    "temp_down": [
+      "forecast",
+      "nwp_temp",
+      1,
+      -2
+    ],
+    "temp_up": [
+      "forecast",
+      "nwp_temp",
+      1,
+      2
+    ],
+    "yesterday_down": [
+      "history",
+      "lmd_ghi",
+      0.9,
+      0
+    ],
+    "yesterday_up": [
+      "history",
+      "lmd_ghi",
+      1.1,
+      0
+    ]
+  },
+  "bootstrap": {
+    "seed": 3407,
+    "draws": 10000,
+    "blocks": [
+      2,
+      1,
+      3
+    ],
+    "level": 0.95
+  }
+}

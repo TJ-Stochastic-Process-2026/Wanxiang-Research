@@ -1,0 +1,74 @@
+{
+  "sites": [
+    "A",
+    "B",
+    "C"
+  ],
+  "start": "2025-01-01",
+  "explore_end": "2025-06-30",
+  "fixed_hours": [
+    8,
+    16
+  ],
+  "ghi_bin_edges": [
+    0,
+    50,
+    200,
+    400,
+    600,
+    800,
+    1000,
+    100000
+  ],
+  "lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "serial_primary": [
+    "yield_h",
+    "ghi_bias",
+    "temp_bias",
+    "variability"
+  ],
+  "permutations": 4999,
+  "permutation_seed": 2026,
+  "bootstrap": {
+    "block_days": [
+      7,
+      3,
+      14
+    ],
+    "reps": 5000,
+    "seed": 3407
+  },
+  "latent": {
+    "fit_end": "2025-04-30",
+    "features": [
+      "log_level",
+      "variability",
+      "ghi_bias"
+    ],
+    "primary_k": 3,
+    "k": [
+      2,
+      3,
+      4
+    ],
+    "seeds": [
+      2026,
+      3407,
+      2027,
+      2031,
+      2037
+    ],
+    "selection": "fit each site and k separately by max training likelihood among converged nonempty starts; no choice by check period; fixed diagonal Gaussian emissions; floor 0.01 standardized variance",
+    "max_iter": 300,
+    "tol": 0.0001,
+    "diagnostic": "Historical density only. For each May-June day use exactly the preceding seven complete days with reset prior. Compare next emission log density to fixed same emissions with iid fitted mixture weights, and to independently fit diagonal mixture. Report paired gain, block intervals and limitations. Never use estimates in power predictions."
+  }
+}

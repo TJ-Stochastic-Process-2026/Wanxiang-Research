@@ -1,0 +1,82 @@
+{
+  "validation_scores": [
+    {
+      "model": "SeasonalNaive",
+      "weight_policy": "frozen",
+      "n_origins": "32",
+      "n_predictions": "3072",
+      "mae": "0.5081668697916667",
+      "rmse": "1.0318541201439808",
+      "mean_mase": "2.0000655399858784"
+    },
+    {
+      "model": "AutoRidge",
+      "weight_policy": "frozen",
+      "n_origins": "32",
+      "n_predictions": "3072",
+      "mae": "0.4992903166600395",
+      "rmse": "0.9613810578474544",
+      "mean_mase": "1.97280465278333"
+    }
+  ],
+  "test_comparison_scores": [
+    {
+      "model": "AutoRidge",
+      "weight_policy": "frozen",
+      "n_origins": "32",
+      "n_predictions": "3072",
+      "mae": "0.3503584937329481",
+      "rmse": "0.6972648203879107",
+      "mean_mase": "1.1789544453837366"
+    },
+    {
+      "model": "SeasonalNaive",
+      "weight_policy": "frozen",
+      "n_origins": "32",
+      "n_predictions": "3072",
+      "mae": "0.37271917936197924",
+      "rmse": "0.7758175317072697",
+      "mean_mase": "1.2576087761044603"
+    },
+    {
+      "model": "MedianEnsemble",
+      "weight_policy": "prediction_ensemble",
+      "n_origins": "32",
+      "n_predictions": "3072",
+      "mae": "0.3510252607995467",
+      "rmse": "0.7138590170098267",
+      "mean_mase": "1.1830232645152758"
+    },
+    {
+      "model": "WeightedEnsemble",
+      "weight_policy": "prediction_ensemble",
+      "n_origins": "32",
+      "n_predictions": "3072",
+      "mae": "0.35094455029707744",
+      "rmse": "0.7135037476116092",
+      "mean_mase": "1.1827360646056384"
+    }
+  ],
+  "plotted_test_windows": [
+    {
+      "unique_id": "PVOD",
+      "origin": "2019-05-11 17:30:00"
+    },
+    {
+      "unique_id": "PVOD",
+      "origin": "2019-05-16 17:30:00"
+    },
+    {
+      "unique_id": "PVOD",
+      "origin": "2019-05-22 17:30:00"
+    },
+    {
+      "unique_id": "PVOD",
+      "origin": "2019-05-30 17:30:00"
+    },
+    {
+      "unique_id": "PVOD",
+      "origin": "2019-06-03 17:30:00"
+    }
+  ]
+}

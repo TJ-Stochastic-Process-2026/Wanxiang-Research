@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.docx binary
+*.pdf binary
+*.pptx binary
+*.png binary
+*.py -text
+*.json -text
+*.txt -text
+*.svg -text
+*.csv -text
+report/source/* -text
+experiments/q3/study_*/protocol.md -text

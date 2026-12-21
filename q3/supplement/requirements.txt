@@ -1,0 +1,9 @@
+-r ../study/requirements.txt
+contourpy==1.3.3
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+matplotlib==3.10.6
+packaging==26.4
+pillow==13.0.0
+pyparsing==3.3.4
