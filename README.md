@@ -1,8 +1,15 @@
 # 光伏功率的滚动评测与次日预测
 
-同济大学《随机过程》期末作业 · [TJ-Stochastic-Process-2026](https://github.com/TJ-Stochastic-Process-2026) · [万象项目 Fork](https://github.com/TJ-Stochastic-Process-2026/Wanxiang)
+同济大学《随机过程》期末作业 · [TJ-Stochastic-Process-2026](https://github.com/TJ-Stochastic-Process-2026) · [万象项目 Fork](https://github.com/TJ-Stochastic-Process-2026/Wanxiang) · [小组作业仓库](https://github.com/TJ-Stochastic-Process-2026/Wanxiang-Research)
 
-**[报告 PDF](report/光伏功率的滚动评测与次日预测.pdf) · [可编辑报告](report/光伏功率的滚动评测与次日预测.docx) · [答辩 PPT](presentation/次日光伏功率预测答辩.pptx) · [按报告表号查实验](experiments/README.md#按报告查结果)**
+| 提交材料 | 查看与运行 |
+|---|---|
+| 实验报告 | [PDF 全文](report/光伏功率的滚动评测与次日预测.pdf)（111 页，含代码附录 A–H） |
+| 课堂汇报 | [答辩 PPT](presentation/次日光伏功率预测答辩.pptx)（14 页，7 分钟，含逐页备注） |
+| 第一、二题 | [滚动评测与场景比较](q1_q2/) · [运行说明](q1_q2/README.md) |
+| 第三题 | [Half 评分程序](q3/submission/) · [公开验证与教师文件模式](q3/submission/README.md) |
+| 环境与复现 | [三题复现步骤](#从仓库复现三题) · [统一运行入口](reproduce.py) |
+| 实验依据 | [按报告表号查实验](experiments/README.md#按报告查结果) · [主表和图件源文件](report/source/) |
 
 第三题采用 Half 预测次日光伏功率。评分时请将 [q3/submission](q3/submission/README.md) 下的 13 个 Python 文件放在同一目录。[run.py](q3/submission/run.py) 调用 [solution.py](q3/submission/solution.py)，根据同站过去七天的观测和次日气象预报，一次给出全天 96 个功率值。
 
